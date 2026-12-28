@@ -222,4 +222,4 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 # Dataset
-Human_Activity_Recognition/Data/Data
+Data/
